@@ -9,6 +9,9 @@ module.exports = {
           default: '#131921',
         },
       },
+      clipPath: {
+        'polygon-custom': 'polygon(0 0, 100% 0, 70% 100%, 0% 100%)',
+      },
     },
   },
   plugins: [],

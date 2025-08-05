@@ -1,3 +1,4 @@
+// eslint-disable-next-line no-undef
 module.exports = {
   parser: '@typescript-eslint/parser',
   parserOptions: {
@@ -18,10 +19,10 @@ module.exports = {
     'plugin:prettier/recommended',
   ],
   rules: {
-    "no-use-before-define": "error",
-    "no-unused-vars": "error",
-    "indent": ["error", 2],
-    "react/react-in-jsx-scope": "off",
+    'no-use-before-define': 'error',
+    'no-unused-vars': 'error',
+    indent: ['error', 2],
+    'react/react-in-jsx-scope': 'off',
   },
   settings: {
     react: {

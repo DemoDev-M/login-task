@@ -1,19 +1,24 @@
-import { BrowserRouter, Route, Routes } from 'react-router-dom';
-import Navbar from './Components/Navbar';
-import Contact from './Pages/Contact';
-import About from './Pages/About';
-import Home from './Pages/Home';
+// src/App.tsx
+import React from 'react';
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import Login from './Components/Login';
+import OtpVerification from './Components/OtpVerification';
+import ForgotPassword from './Components/ForgotPassword'; // Import component mới
+import ResetPassword from './Components/ResetPassword'; // Import component mới
+import HomePage from './pages/HomePage';
+import './index.css';
 
 const App: React.FC = () => {
   return (
-    <BrowserRouter>
-      <Navbar />
+    <Router>
       <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/about" element={<About />} />
-        <Route path="/contact" element={<Contact />} />
+        <Route path="/" element={<Login />} />
+        <Route path="/otp-verification" element={<OtpVerification />} />
+        <Route path="/forgot-password" element={<ForgotPassword />} />
+        <Route path="/reset-password" element={<ResetPassword />} />
+        <Route path="/home" element={<HomePage />} />
       </Routes>
-    </BrowserRouter>
+    </Router>
   );
 };
 
